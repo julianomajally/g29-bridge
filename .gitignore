@@ -1,0 +1,10 @@
+.DS_Store
+.venv/
+build/
+bin/
+logs/
+config/config.json
+config/hardware-mapping.json
+# pairing keys live in ~/Library/Application Support/G29Bridge, never here
+console.json
+account_id

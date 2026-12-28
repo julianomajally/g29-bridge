@@ -1,0 +1,14 @@
+{
+  "steering": { "rotation_deg": 300, "deadzone": 0.02, "curve": 1.0, "sensitivity": 1.0, "smoothing_ms": 0, "output_min": 0 },
+  "accelerator": { "target": "r2", "deadzone": 0.03, "curve": 1.0 },
+  "brake": { "target": "l2", "deadzone": 0.03, "curve": 1.0 },
+  "clutch": { "target": "cross", "digital_threshold": 0.5 },
+  "buttons": [
+    { "hid": 5, "name": "right_paddle", "action": "r1" },
+    { "hid": 6, "name": "left_paddle", "action": "l1" },
+    { "hid": 20, "name": "plus", "action": "walk_toggle" },
+    { "hid": 21, "name": "minus", "action": "none" },
+    { "hid": 24, "name": "enter", "action": "touchpad" }
+  ],
+  "shifter": { "mode": "simulated", "reverse_swaps_pedals": true, "neutral_cuts_throttle": false, "gear_throttle_cap": [1, 1, 1, 1, 1, 1, 1, 1] }
+}

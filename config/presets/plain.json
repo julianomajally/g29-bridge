@@ -1,0 +1,7 @@
+{
+  "steering": { "rotation_deg": 300, "deadzone": 0.02, "curve": 1.0, "sensitivity": 1.0, "smoothing_ms": 0, "output_min": 0 },
+  "accelerator": { "target": "r2" },
+  "brake": { "target": "l2" },
+  "clutch": { "target": "none" },
+  "shifter": { "mode": "off" }
+}
